@@ -10,9 +10,30 @@
     "./icon": "./icon.svg",
     "./locale/*.json": "./locale/*.json"
   },
-  "files": ["./index.js", "cordis.patch.yml", "icon.svg", "locale/*.json", "README.md"],
-  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
-  "engines": { "node": "^22.19.0 || >=24.0.0", "dsh": ">=0.2.1-0 <0.3.0" },
+  "files": [
+    "./index.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale/*.json",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0",
+    "dsh": ">=0.2.1-0 <0.3.0"
+  },
   "packageManager": "pnpm@11.7.0",
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Emilelu/xingchi-turn-guard-dsh.git"
+  },
+  "homepage": "https://github.com/Emilelu/xingchi-turn-guard-dsh#readme",
+  "bugs": {
+    "url": "https://github.com/Emilelu/xingchi-turn-guard-dsh/issues"
+  }
 }
