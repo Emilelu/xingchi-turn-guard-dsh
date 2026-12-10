@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Xingchi Turn Limit Recovery",
+    "description": "Recovers Xingchi turn-limit errors by durably compacting a safe older history range and retrying the request."
+  }
+}

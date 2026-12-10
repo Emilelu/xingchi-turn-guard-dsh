@@ -1,0 +1,8 @@
+- insert:
+    - id: xingchi-turn-limit-guard
+      name: '@local/xingchi-turn-guard-dsh'
+      config:
+        provider: custom
+        gatewayHost: api.xingchiapi.com
+        limitMargin: 5
+        maxRetries: 2
